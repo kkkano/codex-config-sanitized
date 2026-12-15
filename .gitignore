@@ -1,0 +1,16 @@
+.env
+.env.*
+auth.json
+*.pem
+*.key
+*.pfx
+*.aesgcm
+*.sqlite*
+*.jsonl
+*.bak*
+*.log
+*.local.*
+node_modules/
+__pycache__/
+.system/
+sessions/
